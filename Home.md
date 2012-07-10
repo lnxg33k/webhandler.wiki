@@ -1,1 +1,1 @@
-Welcome to the icommand wiki!
+Welcome to the webhandler wiki!
