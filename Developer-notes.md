@@ -1,3 +1,4 @@
+[Known Issues](https://github.com/lnxg33k/webhandler/wiki/Known-Issues)
 # ToDo List
 ### Work on enumeration/"loot" functions
     -> http://g0tmi1k.blogspot.co.uk/2011/08/basic-linux-privilege-escalation.html
