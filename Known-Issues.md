@@ -1,2 +1,0 @@
-# Known Issues/Bugs
-### Uptime
