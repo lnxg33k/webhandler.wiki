@@ -1,5 +1,3 @@
-## Credits
-
 This page is to give credit to people which have contributor to WebHanlder. If you believe your name should be in listed below, please get in contact.
 
 ### Developers
