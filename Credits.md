@@ -1,0 +1,12 @@
+## Credits
+
+This page is to give credit to people which have contributor to WebHanlder. If you believe your name should be in listed below, please get in contact
+
+### Developers
+* Ahmed Shawky ~ [@lnxg33k](https://twitter.com/lnxg33k) ([http://lnxg33k.wordpress.com](http://lnxg33k.wordpress.com))
+* g0tmi1k ~ [@g0tmi1k ](https://twitter.com/g0tmi1k) ([http://www.g0tmi1k.com](http://www.g0tmi1k.com))
+
+### Contributors
+* [@0xAli](https://twitter.com/0xAli) ~ Making a request to create a PHP file
+* [@mandreko](https://twitter.com/mandreko) ~ Getting the attacker's IP address
+* [@pentestmonkey](https://twitter.com/pentestmonkey) ~ Reverse Shell 'Cheat Sheet'
