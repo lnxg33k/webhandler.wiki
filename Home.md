@@ -7,3 +7,5 @@ Welcome to the WebHandler wiki!
 [Known Issues](https://github.com/lnxg33k/webhandler/issues)
 
 [Developer Notes](https://github.com/lnxg33k/webhandler/wiki/Developer-notes)
+
+[Credits/Contact](https://github.com/lnxg33k/webhandler/wiki/Credits)
