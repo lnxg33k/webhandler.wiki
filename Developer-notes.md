@@ -7,8 +7,10 @@
     -> export HISTFILE=/dev/null
     -> *cough*base64*cough*
 ### Windows support
-    -> Client (powershell)
+    -> Client (Powershell)
     -> Server (Commands)
+    -> Reverse connection (Commands)
+    -> Theme (C:\ instead of <user>@<path>)
 ### Backdoor
     -> Create a while loop to forever connect back to attacker (every 5 mins?)
     -> Tested a few backdoors methonds out - need to finish testing the rest ASAP
