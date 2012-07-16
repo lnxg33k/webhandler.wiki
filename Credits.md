@@ -7,4 +7,4 @@ This page is to give credit to people which have contributor to WebHanlder. If y
 ### Contributors
 * [@0xAli](https://twitter.com/0xAli) ~ Making a request to create a PHP file
 * [@mandreko](https://twitter.com/mandreko) ~ Getting the attacker's IP address
-* [@pentestmonkey](https://twitter.com/pentestmonkey) ~ Reverse Shell 'Cheat Sheet'
+* [@pentestmonkey](https://twitter.com/pentestmonkey) ~ Reverse shell 'cheat sheet'
