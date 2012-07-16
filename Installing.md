@@ -1,7 +1,7 @@
-# Backtrack 5 #
+## Backtrack 5 ##
 Below is the commands and output from installing WebHander on [Backtrack](http://backtrack-linux.org)
 
-## Commands:
+### Commands:
 * git clone https://github.com/lnxg33k/webhandler.git
 * cd webhandler/
 * ls -alh
@@ -9,7 +9,7 @@ Below is the commands and output from installing WebHander on [Backtrack](http:/
 * python webhandler.py 
 * python webhandler.py -h
 
-## Output
+### Output
 ```
 root@bt:~# git clone https://github.com/lnxg33k/webhandler.git
 Initialized empty Git repository in /root/webhandler/.git/
