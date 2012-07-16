@@ -16,7 +16,6 @@
     -> Tested a few backdoors methonds out - need to finish testing the rest ASAP
 ### Multiple sessions
     -> ...Like Metasploit
-    -> Able to handle 'reverse' connections too (e.g. an alternative netcat)
     -> Support "cookie" method
 ### Handling/Logging
     -> Enable 'Tab Complete' on commands
