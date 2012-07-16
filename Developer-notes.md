@@ -17,6 +17,7 @@
 ### Multiple sessions
     -> ...Like Metasploit
     -> Support "cookie" method
+    -> LFI to shell
 ### Handling/Logging
     -> Enable 'Tab Complete' on commands
     -> Log all commands entered (e.g. @history to file)
