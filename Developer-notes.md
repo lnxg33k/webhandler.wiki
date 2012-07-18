@@ -5,6 +5,7 @@
     -> @enum php (checks to php settings, e.g. safe mode enabled)
     -> @enum password (search www-root for "passw{,or}d(| |\t)=(| |\t)('|")*('|")")
     -> @enum wordpress (could be any "known" web app - settings and functions from that)
+    -> @enum ip (have fun fun stuff with ipv6)
     -> http://g0tmi1k.blogspot.co.uk/2011/08/basic-linux-privilege-escalation.html
     -> http://pentestmonkey.net/tools/audit/unix-privesc-check
 ### "stealth"/"encode" communication
