@@ -8,4 +8,4 @@ This page is to give credit to people which have contributor to WebHanlder. If y
 * [@0xAli](https://twitter.com/0xAli) ~ Making a request to create a PHP file
 * [@mandreko](https://twitter.com/mandreko) ~ Getting the attacker's IP address
 * [@pentestmonkey](https://twitter.com/pentestmonkey) ~ Reverse shell 'cheat sheet'
-* [@MaXe](https://twitter.com/intern0t) ~ Suggesting a feature
+* [@MaXe](https://twitter.com/intern0t) ~ Suggesting a feature, Reporting a typo
