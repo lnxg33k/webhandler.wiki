@@ -10,4 +10,4 @@ This page is to give credit to people which have contributor to WebHanlder. If y
 * [@pentestmonkey](https://twitter.com/pentestmonkey) ~ Reverse shell 'cheat sheet'
 * [@MaXe](https://twitter.com/intern0t) ~ Suggesting a feature, Reporting a typo
 * [@LeXeL_](https://twitter.com/LeXeL_) ~  Submitted code
-* S3my0n ~ Code improvements
+* [S3my0n](http://s3my0n.blogspot.co.uk/) ~ Code improvements
