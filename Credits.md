@@ -9,3 +9,5 @@ This page is to give credit to people which have contributor to WebHanlder. If y
 * [@mandreko](https://twitter.com/mandreko) ~ Getting the attacker's IP address
 * [@pentestmonkey](https://twitter.com/pentestmonkey) ~ Reverse shell 'cheat sheet'
 * [@MaXe](https://twitter.com/intern0t) ~ Suggesting a feature, Reporting a typo
+* [@LeXeL_](https://twitter.com/LeXeL_) ~  Submitted code
+* S3my0n ~ Code improvements
