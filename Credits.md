@@ -8,6 +8,6 @@ This page is to give credit to people which have contributor to WebHanlder. If y
 * [@0xAli](https://twitter.com/0xAli) ~ Making a request to create a PHP file
 * [@mandreko](https://twitter.com/mandreko) ~ Getting the attacker's IP address
 * [@pentestmonkey](https://twitter.com/pentestmonkey) ~ Reverse shell 'cheat sheet'
-* [@MaXe](https://twitter.com/intern0t) ~ Suggesting a feature, Reporting a typo
-* [@LeXeL_](https://twitter.com/LeXeL_) ~  Submitted code
-* [S3my0n](http://s3my0n.blogspot.co.uk/) ~ Code improvements
+* [@MaXe](https://twitter.com/intern0t) ~ Suggesting a feature & Reporting a typo
+* [@LeXeL_](https://twitter.com/LeXeL_) ~  Submitting code
+* [S3my0n](http://s3my0n.blogspot.co.uk/) ~ Improving code
