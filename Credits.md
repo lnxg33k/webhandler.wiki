@@ -2,7 +2,7 @@ This page is to give credit to people which have contributor to WebHanlder. If y
 
 ### Developers
 * Ahmed Shawky ~ [@lnxg33k](https://twitter.com/lnxg33k) ([http://lnxg33k.wordpress.com](http://lnxg33k.wordpress.com))
-* g0tmi1k ~ [@g0tmi1k](https://twitter.com/g0tmi1k) ([http://www.g0tmi1k.com](http://www.g0tmi1k.com))
+* g0tmi1k ~ [@g0tmi1k](https://twitter.com/g0tmi1k) ([http://g0tmi1k.blogspot.com](http://g0tmi1k.blogspot.com))
 
 ### Contributors
 * [@0xAli](https://twitter.com/0xAli) ~ Making a request to create a PHP file
