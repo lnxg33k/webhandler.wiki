@@ -34,3 +34,5 @@
     -> Inject BeEF
     -> Install PHP code page (thus PHP meterpeter) <- "@enum writable" if we have permission
     -> Web Proxy - get to internal network? (http://laudanum.inguardians.com)
+### Brute Force
+    -> MySQL 
