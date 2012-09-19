@@ -11,7 +11,7 @@ This page is to give credit to people which have contributor to WebHanlder. If y
 * [@MaXe](https://twitter.com/intern0t) ~ Suggesting a feature & Reporting a typo
 * [@LeXeL_](https://twitter.com/LeXeL_) ~  Submitting code
 * [s3my0n](http://s3my0n.blogspot.co.uk) ~ Improving code
-* [MS](https://www.facebook.com/Mohammad.Samiir) ~ FTP Brute-Forcer
+* [MS](https://www.facebook.com/Mohammad.Samiir) ~ Submitting code (FTP Brute-Forcer)
 
 
 ### 3rd Party 
