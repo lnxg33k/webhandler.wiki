@@ -1,7 +1,7 @@
-This page is to give credit to people which have contributor to WebHanlder. If you believe your name should be in listed below, please get in contact.
+This page is to give credit to people who have contributor to WebHanlder. If you believe your name should be listed below, please get in contact.
 
 ### Developers
-* Ahmed Shawky ~ [@lnxg33k](https://twitter.com/lnxg33k) ([http://lnxg33k.wordpress.com](http://lnxg33k.wordpress.com))
+* Ahmed Shawky ~ [@lnxg33k](https://twitter.com/lnxg33k) ([https://cyberdefenders.org](https://cyberdefenders.org))
 * g0tmi1k ~ [@g0tmi1k](https://twitter.com/g0tmi1k) ([http://g0tmi1k.blogspot.com](http://g0tmi1k.blogspot.com))
 
 ### Contributors
